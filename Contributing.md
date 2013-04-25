@@ -25,7 +25,7 @@ improve its performance, do not hesitate to fork and send pull requests.
 
    - Document your changes in the `README.mkd` file, if necessary.
    - Pull requests fixing inconsistencies in the Readme file and the actual
-     behaviour, or otherwise improving the Readme are also welcome.
+     behavior, or otherwise improving the Readme are also welcome.
 
 ### Tests
 
