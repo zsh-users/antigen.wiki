@@ -1,4 +1,5 @@
 Here are some examples of usages of antigen in the wild. Please feel free to add a link to your own antigen configuration to this list.
 
 - [sharat87's zshrc](https://github.com/sharat87/lawn/blob/master/shell/zsh)
-- [rummik's zshrc](https://raw.github.com/rummik/dotfiles/master/zshrc)
+- [rummik's zshrc](https://raw.github.com/rummik/dotfiles/master/.zshrc)
+- [maxUlysse's zshrc](https://github.com/MaxUlysse/myzshrc/blob/master/.zshrc)
