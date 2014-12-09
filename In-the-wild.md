@@ -4,3 +4,4 @@ Here are some examples of usages of antigen in the wild. Please feel free to add
 - [rummik's zshrc](https://raw.github.com/rummik/dotfiles/master/.zshrc)
 - [maxUlysse's zshrc](https://raw.github.com/MaxUlysse/myzsh/master/.zshrc)
 - [asphxia's antigenrc] (https://github.com/asphxia/zshrc/blob/master/.antigenrc)
+- [facleg's antigenrc] (https://github.com/faceleg/dotfiles/blob/master/configuration/zshrc)
