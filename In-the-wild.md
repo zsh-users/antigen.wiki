@@ -5,3 +5,4 @@ Here are some examples of usages of antigen in the wild. Please feel free to add
 - [maxUlysse's zshrc](https://raw.github.com/MaxUlysse/myzsh/master/.zshrc)
 - [desyncr's antigenrc] (https://github.com/desyncr/zshrc/blob/master/.antigenrc)
 - [facleg's antigenrc] (https://github.com/faceleg/dotfiles/blob/master/configuration/zshrc)
+- [pickfire's zshrc_antigen](https://github.com/pickfire/dotfiles/zshrc_antigen) with automatic update
