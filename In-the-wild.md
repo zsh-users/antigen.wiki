@@ -24,3 +24,5 @@ Here are some examples of usages of antigen in the wild. Please feel free to add
 - [mattmcsorley's antigenrc ] (https://github.com/mattmcsorley/dotfiles/blob/master/zsh/antigenrc)
 - [blakeembrey's antigenrc] (https://github.com/blakeembrey/dotfiles/blob/master/.antigenrc)
 - [yhjor1212's antigenrc] (https://github.com/yhjor1212/dotfiles/blob/master/dots/.antigenrc)
+- [jrunning's antigenrc] (https://github.com/jrunning/dotfiles/blob/master/tag-zsh/antigenrc)
+- [mikeMedis's antigenrc] (https://github.com/mikeMedis/dotfiles/blob/master/antigenrc.zsh)
