@@ -1,4 +1,4 @@
-Once [Requirements](Requirements) are met you can follow this guide.
+Once [requirements](Requirements) are met you can follow this guide.
 
 ### Get latest Antigen from Github
 
