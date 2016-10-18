@@ -38,6 +38,8 @@
 
 - [Antigenを使おう](http://www.slideshare.net/mollifier/antigen-47698803)
 
+- [zshのプラグインマネージャーantigenでoh-my-zshの良いとこ取りをする](http://blog.glidenote.com/blog/2012/10/25/antigen/)
+
 - [zsh with Antigen](http://mgdm.net/weblog/zsh-antigen/)
 
 - [Zsh Shell with Antigen + Oh-My-Zsh + Power Level 9k theme](https://www.youtube.com/watch?v=TIkJ5fDz2-g)
