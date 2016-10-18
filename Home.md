@@ -1,5 +1,41 @@
-Welcome to the antigen wiki!
+### Antigen guide
 
-View/Add examples of antigen [in the wild](https://github.com/zsh-users/antigen/wiki/In-the-wild).
+#### For Users
 
-Read about [contributing](https://github.com/zsh-users/antigen/wiki/Contributing) to the project.
+[[Requirements]] - Antigen requirements
+
+[[Quick start]] - Quick start guide
+
+[[Troubleshooting]] - Troubleshooting plugins and configuration
+
+[[Cookbook]] - Tips and tricks
+
+[[How to report a bug]] - How to report a bug
+
+[[Stats comparative]] - Stats
+
+[[In the wild]] - User configurations
+
+#### For Developers
+
+[[Contributing]] - Contributing
+
+[[Release process]] - Release process
+
+[[Git workflow]] - Git workflow
+
+[[Testing workflow]] - Testing workflo
+
+[[Styleguide]] - Styleguide
+
+### External articles
+
+- [Oh-my-zsh is the Disease and Antigen is the Vaccine](http://joshldavis.com/2014/07/26/oh-my-zsh-is-a-disease-antigen-is-the-vaccine/)
+
+- [My switch to Zsh with Antigen](http://blog.namangoel.com/zsh-with-antigen)
+
+- [zsh with Antigen](http://mgdm.net/weblog/zsh-antigen/)
+
+- [Zsh Shell with Antigen + Oh-My-Zsh + Power Level 9k theme](https://www.youtube.com/watch?v=TIkJ5fDz2-g)
+
+- [Getting Started with ZSH](https://blogs.umass.edu/Techbytes/2014/12/01/getting-started-with-zsh/)
