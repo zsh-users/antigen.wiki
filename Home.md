@@ -34,6 +34,10 @@
 
 - [My switch to Zsh with Antigen](http://blog.namangoel.com/zsh-with-antigen)
 
+- [Antigen - vundle-like менеджер плагинов для zsh](https://neoascetic.me/antigen-zsh-plugin-manager/)
+
+- [Antigenを使おう](http://www.slideshare.net/mollifier/antigen-47698803)
+
 - [zsh with Antigen](http://mgdm.net/weblog/zsh-antigen/)
 
 - [Zsh Shell with Antigen + Oh-My-Zsh + Power Level 9k theme](https://www.youtube.com/watch?v=TIkJ5fDz2-g)
