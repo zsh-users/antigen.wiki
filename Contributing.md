@@ -1,55 +1,146 @@
-This project would not exist without all of its users and [contributors][1].
+# Contributing to this project
 
-If you have ideas on how to make the configuration easier to maintain or
-improve its performance, do not hesitate to fork and send pull requests.
+Please take a moment to review this document in order to make the contribution
+process easy and effective for everyone involved.
 
-## Issue Reporting
+Following these guidelines helps to communicate that you respect the time of
+the developers managing and developing this open source project. In return,
+they should reciprocate that respect in addressing your issue or assessing
+patches and features.
 
-   - Check that the issue has not already been reported.
-   - Check that the issue has not already been fixed in the latest code.
-   - Open an issue with a clear title and description in grammatically correct,
-     complete sentences.
 
-## Pull Request
+## Using the issue tracker
 
-   - Read [how to properly contribute to open source projects on GitHub][2].
-   - Use a topic branch to easily amend a pull request later, if necessary.
-   - Write [good commit messages][3].
-   - Squash commits on the topic branch before opening a pull request.
-   - Use the same coding style and spacing. Limit your lines to 80 columns,
-     unless you are entering a long url.
-   - Open a [pull request][4] that relates to but *one subject* with a clear
-     title and description in grammatically correct, complete sentences.
+The [issue tracker](issues) is the preferred channel for [bug reports](#bug-reports),
+[features requests](#feature-requests) and [submitting pull requests](#pull-requests),
+but please respect the following restrictions:
 
-### Readme
+* Please **do not** use the issue tracker for personal support requests (use
+  [Stack Overflow](http://stackoverflow.com/search?q=antigen) or [Gitter](https://gitter.im/antigen-zsh/develop)).
 
-   - Document your changes in the `README.mkd` file, if necessary.
-   - Pull requests fixing inconsistencies in the Readme file and the actual
-     behavior, or otherwise improving the Readme are also welcome.
+* Please **do not** derail or troll issues. Keep the discussion on topic and
+  respect the opinions of others.
 
-### Tests
+## Bug reports
 
-   - If you are adding a new feature, please consider adding a test or two for
-     it.
-   - Pull requests that add no new features, but only new tests testing
-     functionality not already tested, are also welcome.
+A bug is a _demonstrable problem_ that is caused by the code in the repository.
+Good bug reports are extremely helpful - thank you!
 
-### Backwards Compatibility
+Guidelines for bug reports:
 
-   - If you are considering sending a pull request that breaks backwards
-     compatibility, please don't. It is very likely that it will be rejected.
-   - However, we do recognize a certain class of improvements break backwards
-     compatibility. Such exceptions do occur, but I encourage you to first
-     open an issue and discuss your idea before spending time on a pull
-     request that breaks backwards compatibility.
+1. **Use the GitHub issue search** &mdash; check if the issue has already been
+   reported.
 
-## Credit
+2. **Check if the issue has been fixed** &mdash; try to reproduce it using the
+   latest `master` or development branch in the repository.
 
-*Document originally taken from [CONTRIBUTING.md][6] from the prezto project.*
+3. **Isolate the problem** &mdash; create a reduced test
+   case and a live example.
 
-[1]: https://github.com/zsh-users/antigen/contributors
-[2]: http://gun.io/blog/how-to-github-fork-branch-and-pull-request
-[3]: http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
-[4]: https://help.github.com/articles/using-pull-requests
-[5]: http://daringfireball.net/projects/markdown/syntax#img
-[6]: https://github.com/sorin-ionescu/prezto/blob/master/CONTRIBUTING.md
+A good bug report shouldn't leave others needing to chase you up for more
+information.
+
+Please try to be as detailed as possible in your report. Be sure to include:
+
+- Antigen, Zsh and OS version
+- Antigen and Zsh configurations (usually `~/.zshrc` and `~/.antigenrc`)
+- What would you expect to be the outcome?
+- What are the steps to reproduce the issue
+
+All these details will help people to fix any potential bugs.
+
+Example:
+
+> Short and descriptive example bug report title
+>
+> A summary of the issue and the Zsh version/OS environment in which it occurs.
+> If suitable, include the steps required to reproduce the bug.
+>
+> 1. This is the first step
+> 2. This is the second step
+> 3. Further steps, etc.
+>
+> `<url>` - a link to the zsh configuration
+>
+> Any other information you want to share that is relevant to the issue being
+> reported. This might include the lines of code that you have identified as
+> causing the bug, and potential solutions (and your opinions on their
+> merits).
+
+
+## Feature requests
+
+Feature requests are welcome. But take a moment to find out whether your idea
+fits with the scope and aims of the project. It's up to *you* to make a strong
+case to convince the project's developers of the merits of this feature. Please
+provide as much detail and context as possible.
+
+
+## Pull requests
+
+Good pull requests (patches, improvements, new features) are a fantastic
+help. They should remain focused in scope and avoid containing unrelated
+commits.
+
+**Please ask first** before embarking on any significant pull request (e.g.
+implementing features, refactoring code, porting to a different language),
+otherwise you risk spending a lot of time working on something that the
+project's developers might not want to merge into the project.
+
+Please adhere to the coding conventions used throughout a project (indentation,
+accurate comments, etc.) and any other requirements (such as test coverage).
+
+Follow this process if you'd like your work considered for inclusion in the
+project:
+
+1. [Fork](http://help.github.com/fork-a-repo/) the project, clone your fork,
+   and configure the remotes:
+
+   ```bash
+   # Clone your fork of the repo into the current directory
+   git clone https://github.com/<your-username>/<repo-name>
+   # Navigate to the newly cloned directory
+   cd <repo-name>
+   # Assign the original repo to a remote called "upstream"
+   git remote add upstream https://github.com/zsh-users/antigen
+   ```
+
+2. If you cloned a while ago, get the latest changes from upstream:
+
+   ```bash
+   git checkout <dev-branch>
+   git pull upstream <dev-branch>
+   ```
+
+3. Create a new topic branch (off the main project development branch `develop`) to
+   contain your feature, change, or fix:
+
+   ```bash
+   git checkout -b <topic-branch-name>
+   ```
+
+   > Please use `documentation/<descriptive-branch-name>`, `feature/<descriptive-branch-name>` or `bugfix/<descriptive-branch-name>` for branch names if you are enhancing documentation, adding a new feature or creating a bugfix.
+
+4. Commit your changes in logical chunks. Please adhere to these [git commit
+   message guidelines](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
+   or your code is unlikely be merged into the main project. Use Git's
+   [interactive rebase](https://help.github.com/articles/interactive-rebase)
+   feature to tidy up your commits before making them public.
+
+5. Locally merge (or rebase) the upstream development branch into your topic branch:
+
+   ```bash
+   git pull [--rebase] upstream <dev-branch>
+   ```
+
+6. Push your topic branch up to your fork:
+
+   ```bash
+   git push origin <topic-branch-name>
+   ```
+
+7. [Open a Pull Request](https://help.github.com/articles/using-pull-requests/)
+    with a clear title and description.
+
+**IMPORTANT**: By submitting a patch, you agree to allow the project owner to
+license your work under the same license as that used by the project.
