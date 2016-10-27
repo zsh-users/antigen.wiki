@@ -36,6 +36,8 @@
 
 - [Antigen - vundle-like менеджер плагинов для zsh](https://neoascetic.me/antigen-zsh-plugin-manager/)
 
+- [Personalizando zsh: antigen](http://antonio-mario.com/personalizando-zsh-antigen/)
+
 - [Antigenを使おう](http://www.slideshare.net/mollifier/antigen-47698803)
 
 - [zshのプラグインマネージャーantigenでoh-my-zshの良いとこ取りをする](http://blog.glidenote.com/blog/2012/10/25/antigen/)
