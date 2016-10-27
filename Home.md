@@ -24,7 +24,7 @@
 
 [[Git workflow]] - Git workflow
 
-[[Testing workflow]] - Testing workflo
+[[Testing workflow]] - Testing workflow
 
 [[Styleguide]] - Styleguide
 
