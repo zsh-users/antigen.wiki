@@ -35,6 +35,8 @@
 
 - [Oh-my-zsh is the Disease and Antigen is the Vaccine](http://joshldavis.com/2014/07/26/oh-my-zsh-is-a-disease-antigen-is-the-vaccine/)
 
+- [Just discovered.. zsh!](https://arteymix.github.io/2015/01/20/just-discovered-zsh.html)
+
 - [My switch to Zsh with Antigen](http://blog.namangoel.com/zsh-with-antigen)
 
 - [Antigen - vundle-like менеджер плагинов для zsh](https://neoascetic.me/antigen-zsh-plugin-manager/)
