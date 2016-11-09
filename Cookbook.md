@@ -1,4 +1,4 @@
-# Plugin development
+## Plugin development
 
 In order to develop and load a plugin with Antigen you should configure the plugin as follows:
 
