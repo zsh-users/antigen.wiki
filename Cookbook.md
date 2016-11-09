@@ -22,7 +22,9 @@ If your bundle do use compinit in some way remember to always refresh your `.zco
 
 If you need to load antigen faster you may load bundles statically from cache. This way you can avoid loading and running antigen.
 
-Example:
+Note: This will be unnecessary for `2.x` as this will be performed by antigen itself.
+
+Example `.zshrc`:
 
     # If there is cache available
     if [[ -f ${ADOT:-$HOME/.antigen}/.cache/.zcache-payload ]]; then
