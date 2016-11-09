@@ -17,3 +17,29 @@ Use `antigen theme` in the case you're developing a theme rather than a bundle.
 If your bundle do use compinit in some way remember to always refresh your `.zcompdump` file. The easiest way is to run:
 
     rm ~/.zcompdump*
+
+## Static bundle loading
+
+If you need to load antigen faster you may load bundles statically from cache. This way you can avoid loading and running antigen.
+
+Example:
+
+    # If there is cache available
+    if [[ -f ${ADOT:-$HOME/.antigen}/.cache/.zcache-payload ]]; then
+        # Load bundles statically
+        source ${ADOT:-$HOME/.antigen}/.cache/.zcache-payload
+
+        # You will need to call compinit
+        autoload -Uz compinit
+        compinit -d ${HOME}/.zcompdump
+    else
+        # If there is no cache available do load and execute antigen
+        source $ANTIGEN/antigen.zsh
+
+        # I'm using antigen-init here but your usual antigen-bundle,
+        # antigen-theme, antigen-apply will work as well
+        antigen init $ZSH_CUSTOM/.antigenrc
+    fi
+    
+
+This way you can greatly improve performance.
