@@ -27,6 +27,8 @@ You may see the scheduled milestones [here](https://github.com/zsh-users/antigen
     # Current changes in README.mkd, CHAGELOG.md will be commited
     # into a release commit and the branch pushed upstream
 
+Once you push `release/${VERSION}` create a new PR to `develop`. If everything is OK, merge and publish the new release.
+
 ### Release checklist
 - [ ] Address all PR and Issues
 - [ ] Draft Release Announcement
