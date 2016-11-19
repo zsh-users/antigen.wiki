@@ -1,6 +1,6 @@
 We use [cram](https://bitheap.org/cram/) for functional-like testing. This ensures we won't unexpectedly introduce bugs or generate regressions.
 
-Our tests run in [Travis](travis-ci.org/zsh-users/antigen) for every Pull Request.
+Our tests run in [Travis](https://travis-ci.org/zsh-users/antigen) for every Pull Request.
 
 ### Requirements
 
