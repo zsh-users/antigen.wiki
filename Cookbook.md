@@ -45,3 +45,23 @@ Example `.zshrc`:
     
 
 This way you can greatly improve performance.
+
+## Init command
+
+Use this command to load antigen configuration. Example set up:
+
+`.zshrc`:
+
+    source antigen.zsh
+    antigen init .antigenrc
+
+`.antigenrc`:
+
+    antigen use oh-my-zsh
+
+    antigen bundle ...
+    antigen theme ...
+
+    antigen apply
+
+This setup further improves cache performance (~0.02s). One caveat: `antigen-init` command  doesn't look into bundle configuration changes, thus you'll need to use `antigen-reset` to reload plugins.
