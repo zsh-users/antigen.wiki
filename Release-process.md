@@ -44,6 +44,18 @@ Once develop is up-to-date create a new tag and a GitHub release:
 
     # make deploy will create a ${VERSION} tag and push it to upstream
 
+### Release signing
+
+We currently sign our releases with the following key: 0xD391DC9D67875F1B. Do verify by issuing the following commands:
+
+    gpg --recv-keys 0xD391DC9D67875F1B # Only once
+    zcat {VERSION}.tar.gz | gpg --verify {VERSION}.tar.gz.sign -
+
+If everything is OK it should print:
+
+    gpg: Signature made Sat 10 Dec 2016 06:02:48 AM UTC using RSA key ID 67875F1B
+    gpg: Good signature from "Darío Cavuotti <des@riseup.net>"
+
 ### Release checklist
 - [ ] Address all PR and Issues
 - [ ] Draft Release Announcement
