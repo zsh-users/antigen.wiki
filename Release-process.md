@@ -42,6 +42,8 @@ Once develop is up-to-date create a new tag and a GitHub release:
     # ${VERSION}.tar.gz and ${VERSION}.tar.gz.sign will be created
     # .tar.gz and .sign must be added as a release artifact
 
+    # make deploy will create a ${VERSION} tag and push it to upstream
+
 ### Release checklist
 - [ ] Address all PR and Issues
 - [ ] Draft Release Announcement
