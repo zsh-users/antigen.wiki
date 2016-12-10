@@ -38,9 +38,9 @@ Once you push `release/${VERSION}` create a new PR to `develop`. If everything i
 
 Once develop is up-to-date create a new tag and a GitHub release:
 
-   make deploy
-   # ${VERSION}.tar.gz and ${VERSION}.tar.gz.sign will be created
-   # .tar.gz and .sign must be added as a release artifact
+    make deploy
+    # ${VERSION}.tar.gz and ${VERSION}.tar.gz.sign will be created
+    # .tar.gz and .sign must be added as a release artifact
 
 ### Release checklist
 - [ ] Address all PR and Issues
