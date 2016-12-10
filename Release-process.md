@@ -27,11 +27,24 @@ You may see the scheduled milestones [here](https://github.com/zsh-users/antigen
     # Current changes in README.mkd, CHAGELOG.md will be commited
     # into a release commit and the branch pushed upstream
 
-Once you push `release/${VERSION}` create a new PR to `develop`. If everything is OK, merge and publish the new release.
+Once you push `release/${VERSION}` create a new PR to `develop`. If everything is OK, merge into develop:
+
+    git checkout develop
+    git rebase -i release/${VERSION}
+
+    # Sign release and publish
+    git commit -S --amend
+    git push upstream develop
+
+Once develop is up-to-date create a new tag and a GitHub release:
+
+   make deploy
+   # ${VERSION}.tar.gz and ${VERSION}.tar.gz.sign will be created
+   # .tar.gz and .sign must be added as a release artifact
 
 ### Release checklist
 - [ ] Address all PR and Issues
 - [ ] Draft Release Announcement
-- [ ] Make release && make publish
+- [ ] Make release, publish and deploy
 - [ ] Update gitter channel message
 - [ ] Update website
