@@ -3,7 +3,7 @@ With that in mind every release has a testing phase of days or weeks, depending 
 
 ### Release schedule
 
-Releases are scheduled bi-weekly for minor/patch versions. Major version may take a mouth or two, depending on the version load.
+Releases are scheduled bi-weekly for minor/patch versions. Major version may take a month or two, depending on the version load.
 
 You may see the scheduled milestones [here](https://github.com/zsh-users/antigen/milestones). You can also see the planning in [our Trello board](https://trello.com/b/P0xrGgfT/antigen).
 
