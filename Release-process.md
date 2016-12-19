@@ -24,10 +24,10 @@ You may see the scheduled milestones [here](https://github.com/zsh-users/antigen
     # Edit the CHANGELOG.md with relevant information for the release
 
     make publish
-    # Current changes in README.mkd, CHAGELOG.md will be commited
-    # into a release commit and the branch pushed upstream
+    # Current changes in README.mkd, CHANGELOG.md will be commited
+    # into a release branch and the branch pushed upstream
 
-Once you push `release/${VERSION}` create a new PR to `develop`. If everything is OK, merge into develop:
+Once you push `release/${VERSION}` create a new PR to `develop`. If everything is OK, merge into `develop` this way:
 
     git checkout develop
     git rebase -i release/${VERSION}
