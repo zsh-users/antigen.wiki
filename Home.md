@@ -30,12 +30,9 @@
 
 ### External articles
 
-
-- [Awesome cmd line with antigen (zsh plugin manager)](https://medium.com/cocoaacademymag/awesome-cmd-line-with-antigen-zsh-plugin-manager-d497574f7b5)
-
 - [Oh-my-zsh is the Disease and Antigen is the Vaccine](http://joshldavis.com/2014/07/26/oh-my-zsh-is-a-disease-antigen-is-the-vaccine/)
 
-- [Personalizando zsh: antigen](http://antonio-mario.com/personalizando-zsh-antigen/)
+- [Awesome cmd line with antigen (zsh plugin manager)](https://medium.com/cocoaacademymag/awesome-cmd-line-with-antigen-zsh-plugin-manager-d497574f7b5)
 
 - [Just discovered.. zsh!](https://arteymix.github.io/2015/01/20/just-discovered-zsh.html)
 
