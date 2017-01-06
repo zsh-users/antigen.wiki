@@ -65,3 +65,13 @@ Use this command to load antigen configuration. Example set up:
     antigen apply
 
 This setup further improves cache performance (~0.02s). One caveat: `antigen-init` command  doesn't look into bundle configuration changes, thus you'll need to use `antigen-reset` to reload plugins.
+
+
+## Configure `compdump` location
+
+Use `ANTIGEN_COMPDUMPFILE` to configure zsh `compdump` file location:
+
+`.zshrc`:
+
+    export ANTIGEN_COMPDUMPFILE=/path/to/location/.zcompdump
+
