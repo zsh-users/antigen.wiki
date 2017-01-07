@@ -9,23 +9,20 @@ You may see the scheduled milestones [here](https://github.com/zsh-users/antigen
 
 ### Process step-by-step
 
-    make release
-    # vi will open up with VERSION file loaded
-    # Edit the current version to be released
-    
+    make release version=$version
+    # Will update VERSION file with release version
     # A new branch release/${VERSION} will be created
 
-    # Antigen will be built and cram tests ran
-
-    # vi will open up with README.mkd file loaded
-    # Edit the README.mkd updating URLS, version references etc
+    # Antigen will be built and cram tests run
 
     # vi will open up with CHANGELOG.md file loaded
     # Edit the CHANGELOG.md with relevant information for the release
 
+    # Current changes in README.mkd, CHANGELOG.md and
+    # bin/antigen.zsh will be commited into a release branch
+
     make publish
-    # Current changes in README.mkd, CHANGELOG.md will be commited
-    # into a release branch and the branch pushed upstream
+    # Release branch will be pushed upstream
 
 Once you push `release/${VERSION}` create a new PR to `develop`. If everything is OK, merge into `develop` this way:
 
