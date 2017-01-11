@@ -50,3 +50,4 @@ We recommend rather than `.zshrc` to use `.antigenrc` but both methods are perfe
     # Tell antigen that you're done
     antigen apply
 
+Next time you open up a terminal you'll see Antigen installing your plugins and you'll be ready to go!
