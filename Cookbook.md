@@ -75,3 +75,30 @@ Use `ANTIGEN_COMPDUMPFILE` to configure zsh `compdump` file location:
 
     export ANTIGEN_COMPDUMPFILE=/path/to/location/.zcompdump
 
+
+## Configure custom default library
+
+Antigen supports Oh-My-Zsh and Prezto by default. So you can easily manage bundles from those libraries, this way:
+
+`.antigenrc`:
+
+    antigen use oh-my-zsh
+    antigen bundle git-extras
+    antigen theme agnoster
+    antigen apply
+
+Both `git-extras` and `agnoster` theme are going to be used from Oh-My-Zsh repository. This work for Oh-My-Zsh and Prezto in the same way.
+
+If you have a Oh-My-Zsh or Prezto fork and you naturally will prefer to use this fork instead. With `Antigen` it's easy to do that, with a simple configuration:
+
+`.zshrc`
+
+    ANTIGEN_DEFAULT_REPO_URL=https://github.com/custom/oh-my-zsh
+
+`.antigenrc`
+
+    antigen bundle git-extras
+    antigen apply
+
+In this example `git-extras` will be loaded from `custom/oh-my-zsh` repository, instead of the canonical one.
+
