@@ -60,3 +60,5 @@
 
 - [What Can Antigen Do For You?](http://blog.andrewlang.net/post/150662693408/what-can-antigen-do-for-you)
 
+- [A Modern Terminal Workflow](http://wrotenwrites.com/a_modern_terminal_workflow_3/)
+
