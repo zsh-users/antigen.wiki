@@ -102,3 +102,13 @@ If you have a Oh-My-Zsh or Prezto fork and you naturally will prefer to use this
 
 In this example `git-extras` will be loaded from `custom/oh-my-zsh` repository, instead of the canonical one.
 
+You can also use a custom library url as follow:
+
+    
+`.antigenrc`
+
+    antigen use https://github.com/custom/library.git
+    antigen bundle git
+    antigen apply
+
+Here, `git` bundle will be loaded from `custom/library` library.
