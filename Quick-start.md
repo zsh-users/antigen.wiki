@@ -1,11 +1,13 @@
 Once [requirements](Requirements) are met you can follow this guide.
 
-### Get latest Antigen from Github
+### Get latest stable Antigen from Github
 
-    curl https://cdn.rawgit.com/zsh-users/antigen/v1.2.1/bin/antigen.zsh > $HOME/antigen.zsh
+    curl git.io/antigen > $HOME/antigen.zsh
     
 Antigen should be installed in your `$HOME` directory. You could alternatively use
 a [package manager](https://github.com/zsh-users/antigen#installation) for your operative system.
+
+You can get our nightly build at `git.io/antigen-nightly`.
 
 ### Load antigen in your current shell
 
