@@ -9,33 +9,26 @@ Antigen is actively tested against a variety of Linux variants as well as BSD an
 
 ### Dependencies
 
-* zsh 4.3.5+
-* curl (for installation)
-* git 1.x+
+* zsh 4.3.11+
+* git 1.8+
 
 ### Mac OS
 
 Install dependencies with Homebrew:
     
-    brew install zsh
-    brew install curl
-    brew install git
+    brew install zsh git
 
 ### Ubuntu
 
 Install dependencies with Apt-Get:
 
-    apt-get install zsh
-    apt-get install curl
-    apt-get install git
+    apt-get install zsh git
     
 ### Fedora
 
 Install dependencies with DNF:
 
-    dnf install zsh
-    dnf install curl
-    dnf install git
+    dnf install zsh git
 
 ### FreeBSD
 
