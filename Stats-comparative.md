@@ -2,4 +2,4 @@
 
 * Time expressed in seconds
 * See [here](https://docs.google.com/spreadsheets/d/1ARbI5_1A6P5JjO2PHluIGJ8xM2Cdi7eHuROFvV8sleY/edit?usp=sharing) for source
-* See [here](https://github.com/desyncr/antigen-stats) for script.
+* See [here](https://github.com/desyncr/antigen-stats) for generation script
