@@ -27,9 +27,9 @@ Note: This will be unnecessary for `2.x` as this will be performed by antigen it
 Example `.zshrc`:
 
     # If there is cache available
-    if [[ -f ${ADOT:-$HOME/.antigen}/.cache/.zcache-payload ]]; then
+    if [[ -f ${ADOTDIR:-$HOME/.antigen}/.cache/.zcache-payload ]]; then
         # Load bundles statically
-        source ${ADOT:-$HOME/.antigen}/.cache/.zcache-payload
+        source ${ADOTDIR:-$HOME/.antigen}/.cache/.zcache-payload
 
         # You will need to call compinit
         autoload -Uz compinit
