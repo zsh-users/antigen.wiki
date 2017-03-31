@@ -20,9 +20,9 @@ If your bundle do use compinit in some way remember to always refresh your `.zco
 
 ## Static bundle loading
 
-If you need to load antigen faster you may load bundles statically from cache. This way you can avoid loading and running antigen.
+If you need to load Antigen faster you may load bundles statically from cache. This way you can avoid loading and running Antigen each time you shell starts.
 
-Note: This will be unnecessary for `2.x` as this will be performed by antigen itself.
+Note: This will be unnecessary for `2.x` (current `develop`) as this will be performed by Antigen itself.
 
 Example `.zshrc`:
 
