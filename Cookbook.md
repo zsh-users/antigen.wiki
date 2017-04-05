@@ -2,9 +2,6 @@
 
 In order to develop and load a plugin with Antigen you should configure the plugin as follows:
 
-    # Disable antigen's cache to always load latest changes from the plugin
-    export _ANTIGEN_CACHE_ENABLED=false
-
     # Pass --no-local-clone to antigen's bundle to tell antigen to load the plugin
     # from /path/to/plugin rather than cloning it
     antigen bundle /path/to/plugin --no-local-clone
@@ -16,7 +13,7 @@ Use `antigen theme` in the case you're developing a theme rather than a bundle.
 
 If your bundle do use compinit in some way remember to always refresh your `.zcompdump` file. The easiest way is to run:
 
-    rm ~/.zcompdump*
+    rm $ANTIGEN_COMPDUMP
 
 ## Static bundle loading
 
@@ -42,9 +39,8 @@ Example `.zshrc`:
         # antigen-theme, antigen-apply will work as well
         antigen init $ZSH_CUSTOM/.antigenrc
     fi
-    
 
-This way you can greatly improve performance.
+This way you can greatly improve performance. It's unnecessary on Antigen v2 and above as Antigen do lazy-load itself and uses cache when available, plus compiling cache as well. 
 
 ## Init command
 
@@ -75,6 +71,7 @@ Use `ANTIGEN_COMPDUMPFILE` to configure zsh `compdump` file location:
 
     export ANTIGEN_COMPDUMPFILE=/path/to/location/.zcompdump
 
+Note: On Antigen v2 and above this configuration is `ANTIGEN_COMPDUMP`.
 
 ## Configure custom default library
 
