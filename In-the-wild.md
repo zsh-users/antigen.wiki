@@ -1,5 +1,7 @@
 Here are some examples of usages of antigen in the wild. Please feel free to add a link to your own antigen configuration to this list.
 
+You'll find more with GitHub's [search](https://github.com/search?q=antigen&type=Code&utf8=%E2%9C%93).
+
 - [alex's zshrc](https://github.com/alexrochas/dotfiles/blob/master/home/.zsh/antigen.zsh)
 - [HeroCC's zshrc](https://github.com/HeroCC/dotfiles/blob/master/zsh/zshrc)
 - [sharat87's zshrc](https://github.com/sharat87/lawn/blob/master/shell/zsh)
@@ -28,3 +30,16 @@ Here are some examples of usages of antigen in the wild. Please feel free to add
 - [yhjor1212's antigenrc](https://github.com/yhjor1212/dotfiles/blob/master/dots/.antigenrc)
 - [jrunning's antigenrc](https://github.com/jrunning/dotfiles/blob/master/tag-zsh/antigenrc)
 - [mikeMedis's antigenrc](https://github.com/mikeMedis/dotfiles/blob/master/antigenrc.zsh)
+- [halkeye's antigenrc](https://github.com/halkeye/dotfiles/blob/master/zshrc)
+- [francoiscote's antigenrc](https://github.com/francoiscote/dotfiles-macos/blob/master/zshrc)
+- [serebrov's antigenrc](https://github.com/serebrov/zshrc/blob/master/.zshrc)
+- [timraymond's antigenrc](https://github.com/timraymond/dotfiles/blob/master/zshrc)
+- [marcusolsson's antigenrc](https://github.com/marcusolsson/dotfiles/blob/master/roles/zsh/files/zshrc)
+- [yiwang's antigenrc](https://github.com/yiwang/dotfiles/blob/master/home/.zshrc)
+- [keyolk's antigenrc](https://github.com/keyolk/.dotfiles/blob/master/zsh/zshrc.symlink)
+- [ajh's antigenrc](https://github.com/ajh/dotfiles/blob/master/configs/zsh/dot_zshrc)
+- [pkrefta's antigenrc](https://github.com/pkrefta/dotfiles/blob/master/zshrc)
+- [AlexisFinn's antigenrc](https://github.com/AlexisFinn/linux-home/blob/master/.zshrc)
+
+
+If you don't want your repository listed here please open up an issue at https://github.com/zsh-users/antigen/issues and it will be removed right away.
