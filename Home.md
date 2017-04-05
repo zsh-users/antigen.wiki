@@ -12,7 +12,7 @@
 
 [[How to report a bug]] - How to report a bug
 
-[[Stats comparative]] - Stats
+[[Stats comparative]] - Start up time comparatives
 
 [[In the wild]] - User configurations
 
