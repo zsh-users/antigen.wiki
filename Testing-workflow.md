@@ -4,13 +4,14 @@ Our tests run in [Travis](https://travis-ci.org/zsh-users/antigen) for every Pul
 
 ### Requirements
 
-Install Python and `pip`:
+For running tests on Docker you'll need Docker installed.
+
+For running tests on local install Python and `pip`:
 
     apt-get install python-pip
     # dnf install python-pip
 
-### Install cram
-
+    # install cram
     pip install cram==0.6.*
 
 ### Running tests
@@ -18,10 +19,6 @@ Install Python and `pip`:
 When developing new features or fixing bugs your most common workflow would be:
 
     make build
-    make tests PYENV=
+    make tests
 
 You can use a filewatcher to streamline your work.
-
-You can also customize the shell you want your tests to run with:
-
-    make tests PYENV= ZSH=/usr/local/bin/zsh-5.2
