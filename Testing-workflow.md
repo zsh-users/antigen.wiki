@@ -18,7 +18,6 @@ For running tests on local install Python and `pip`:
 
 When developing new features or fixing bugs your most common workflow would be:
 
-    make build
     make tests
 
 You can use a filewatcher to streamline your work.
