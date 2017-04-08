@@ -43,14 +43,16 @@ Once develop is up-to-date create a new tag and a GitHub release:
 
 ### Release signing
 
-We currently sign our releases with the following key: `0xD7CF4E0C28A9979E`. Do verify by issuing the following commands:
+We currently sign our releases with the following key: `0xD7CF4E0C28A9979E`.
+
+Do verify by issuing the following commands:
 
     gpg --recv-keys 0xD7CF4E0C28A9979E # Only once
     zcat {VERSION}.tar.gz | gpg --verify {VERSION}.tar.gz.sign -
 
 If everything is OK it should print:
 
-    gpg: Signature made Sat 10 Dec 2016 06:02:48 AM UTC using RSA key ID 67875F1B
+    gpg: Signature made Sat 08 Apr 2017 03:59:18 PM -03 using RSA key ID 28A9979E
     gpg: Good signature from "Darío Cavuotti <des@riseup.net>"
 
 ### Release checklist
