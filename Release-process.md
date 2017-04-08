@@ -45,9 +45,12 @@ Once develop is up-to-date create a new tag and a GitHub release:
 
 We currently sign our releases with the following key: `0xD7CF4E0C28A9979E`.
 
+In order to verify our releases you'll need to retrieve our release keys:
+
+    gpg --recv-keys 0xD7CF4E0C28A9979E
+
 Do verify by issuing the following commands:
 
-    gpg --recv-keys 0xD7CF4E0C28A9979E # Only once
     zcat {VERSION}.tar.gz | gpg --verify {VERSION}.tar.gz.sign -
 
 If everything is OK it should print:
