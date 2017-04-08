@@ -9,7 +9,7 @@ You may see the scheduled milestones [here](https://github.com/zsh-users/antigen
 
 ### Process step-by-step
 
-    make release version=$version
+    VERSION=$VERSION make release  # $VERSION is in the form: v1.2.3
     # Will update VERSION file with release version
     # A new branch release/${VERSION} will be created
 
@@ -21,10 +21,12 @@ You may see the scheduled milestones [here](https://github.com/zsh-users/antigen
     # Current changes in README.mkd, CHANGELOG.md and
     # bin/antigen.zsh will be commited into a release branch
 
-    make publish
+    VERSION=$VERSION make publish
     # Release branch will be pushed upstream
 
-Once you push `release/${VERSION}` create a new PR to `develop`. If everything is OK, merge into `develop` this way:
+Once you push `release/${VERSION}` create a new PR to `develop`.
+
+If everything is OK, merge into `develop` this way:
 
     git checkout develop
     git rebase -i release/${VERSION}
@@ -35,7 +37,7 @@ Once you push `release/${VERSION}` create a new PR to `develop`. If everything i
 
 Once develop is up-to-date create a new tag and a GitHub release:
 
-    make deploy
+    VERSION=$VERSION make deploy
     # ${VERSION}.tar.gz and ${VERSION}.tar.gz.sign will be created
     # .tar.gz and .sign must be added as a release artifact
 
