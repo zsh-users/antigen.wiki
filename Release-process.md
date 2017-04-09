@@ -16,7 +16,7 @@ Releases are labeled as `current` and `stable`.
 
 - Stable releases on the other hand moves slower than normal releases. They are available on a monthly basis (major releases, minor).
 
-Release schedule for both channels is independent from one another. A release for `current` doesn't means a release for `stable`.
+Release schedule for both channels are independent from one another. A release for `current` doesn't means a release for `stable`.
 
 ### Process step-by-step
 
