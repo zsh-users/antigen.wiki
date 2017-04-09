@@ -7,6 +7,17 @@ Releases are scheduled bi-weekly for minor/patch versions. Major version may tak
 
 You may see the scheduled milestones [here](https://github.com/zsh-users/antigen/milestones). You can also see the planning in [our Trello board](https://trello.com/b/P0xrGgfT/antigen).
 
+
+### Naming convention
+
+Releases are labeled as `current` and `stable`.
+
+- [Current releases](https://github.com/zsh-users/antigen/releases/latest) always point to the latest released version. A new release is often available bi-weekly (minor, patch versions).
+
+- Stable releases on the other hand moves slower than normal releases. They are available on a monthly basis (major releases, minor).
+
+Release schedule for both channels is independent from one another. A release for `current` doesn't means a release for `stable`.
+
 ### Process step-by-step
 
     VERSION=$VERSION make release  # $VERSION is in the form: v1.2.3
