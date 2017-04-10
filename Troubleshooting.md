@@ -1,4 +1,4 @@
-# Asked for GitHub user and password when installed bundles
+# Asked for GitHub user and password when installing bundles
 
 This often happens when a github url is wrong/invalid. Do check your bundle's url, often in the form of:
 
