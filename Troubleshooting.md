@@ -10,7 +10,7 @@ In your browser before trying it again.
 
 Please note that Antigen uses a caching mechanism in order to provide good load performance. This is done by compiling your configurations/bundles. If you're testing our configuration/bundles you may have to configure Antigen to auto-detect your changes this way:
 
-    typeset -A ANTIGEN_CHECK_FILES=(/path/to/.zshrc /path/to/.antigenrc)
+    typeset -a ANTIGEN_CHECK_FILES=(/path/to/.zshrc /path/to/.antigenrc)
 
 Where you're indicating Antigen to look for changes in those files in order to re-load configuration from scratch.
 
