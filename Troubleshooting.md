@@ -1,3 +1,11 @@
+# Asked for GitHub user and password when installed bundles
+
+This often happens when a github url is wrong/invalid. Do check your bundle's url, often in the form of:
+
+    https://github.com/<bundle/name>.git
+
+In your browser before trying it again.
+
 # My bundles won't update!
 
 Please note that Antigen uses a caching mechanism in order to provide good load performance. This is done by compiling your configurations/bundles. If you're testing our configuration/bundles you may have to configure Antigen to auto-detect your changes this way:
