@@ -4,7 +4,7 @@ Our tests run in [Travis](https://travis-ci.org/zsh-users/antigen) for every Pul
 
 ### Requirements
 
-For running tests on Docker you'll need Docker installed.
+For running tests on Docker you'll need Docker installed. Check Docker installation [instructions](https://docs.docker.com/engine/installation/).
 
 For running tests on local install Python and `pip`:
 
