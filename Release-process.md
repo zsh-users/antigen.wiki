@@ -10,13 +10,19 @@ You may see the scheduled milestones [here](https://github.com/zsh-users/antigen
 
 ### Naming convention
 
-Releases are labeled as `stable`, `current` and `develop`/`next`.
+Releases are labeled as `stable`, `current`.
 
 - [`stable`](https://github.com/zsh-users/antigen/tree/master) releases are available on a monthly basis (major releases, minor). These releases are considered stable as these are the result of weeks of minor and patch revisions.
 
 - [`current`](https://github.com/zsh-users/antigen/releases/latest) releases always point to the latest released version. A new release is often available bi-weekly (minor, patch versions).
 
-- [`develop`/`next`](https://github.com/zsh-users/antigen/tree/develop) are not actual releases but anything in `develop` branch. With a new release `develop` points to the last release but as time and development progresses it starts to diverge.
+## Branching 
+
+- [`master`](https://github.com/zsh-users/antigen/tree/master) Last stable release.
+
+- [`develop`](https://github.com/zsh-users/antigen/tree/develop) Anything ready for next release (minor, patch).
+
+- [`next`](https://github.com/zsh-users/antigen/tree/next) Work in progress for next minor release.
 
 Release schedule for each channel is independent from one another. A release for `current` doesn't means a release for `stable`.
 
