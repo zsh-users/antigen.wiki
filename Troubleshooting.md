@@ -14,6 +14,12 @@ Please note that Antigen uses a caching mechanism in order to provide good load 
 
 Where you're indicating Antigen to look for changes in those files in order to re-load configuration from scratch.
 
+You may as well disable caching by setting up `ANTIGEN_CACHE` environment variable to `false`:
+
+    ANTIGEN_CACHE=false
+
+(This is available from `v2.1.0` and up).
+
 Alternatively you may use `antigen reset` command.
 
 # Completions won't work!
