@@ -22,8 +22,6 @@
 
 [[Release process]] - Release process
 
-[[Git workflow]] - Git workflow
-
 [[Testing workflow]] - Testing workflow
 
 [[Styleguide]] - Styleguide
