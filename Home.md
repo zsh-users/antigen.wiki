@@ -6,6 +6,8 @@
 
 [[Quick start]] - Quick start guide
 
+[[Commands]] - Commands
+
 [[Troubleshooting]] - Troubleshooting plugins and configuration
 
 [[Cookbook]] - Tips and tricks
