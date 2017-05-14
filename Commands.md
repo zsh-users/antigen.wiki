@@ -1,5 +1,3 @@
-## Commands
-
 ### antigen bundle
 
 This command tells Antigen to install (if not already installed) and load the
