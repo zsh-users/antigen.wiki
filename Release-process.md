@@ -24,7 +24,9 @@ Releases are labeled as `stable`, `current`.
 
 - [`next`](https://github.com/zsh-users/antigen/tree/next) Work in progress for next minor release.
 
-Release schedule for each channel is independent from one another. A release for `current` doesn't means a release for `stable`.
+Release schedule for each channel is independent from one another. A release for `current` doesn't mean a release for `stable`.
+
+`stable` releases comes from `master` meanwhile `current` releases from `develop`. There is not a release for `next` as it's merged into `develop` before a minor or major release.
 
 ### Process step-by-step
 
