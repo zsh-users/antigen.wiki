@@ -6,6 +6,8 @@
 
 [[Quick start]] - Quick start guide
 
+[[Configuration]] - Configuration
+
 [[Commands]] - Commands
 
 [[Troubleshooting]] - Troubleshooting plugins and configuration
