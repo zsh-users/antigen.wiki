@@ -1,6 +1,6 @@
 Once [requirements](Requirements) are met you can follow this guide.
 
-### Get latest stable Antigen from Github
+### Get latest stable release
 
     curl -L git.io/antigen > $HOME/antigen.zsh
     
