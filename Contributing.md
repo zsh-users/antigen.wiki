@@ -9,7 +9,7 @@ patches and features.
 
 ## Using the issue tracker
 
-The [issue tracker](issues) is the preferred channel for [bug reports](#bug-reports),
+The [issue tracker](/zsh-users/antigen/issues) is the preferred channel for [bug reports](#bug-reports),
 [features requests](#feature-requests) and [submitting pull requests](#pull-requests),
 but please respect the following restrictions:
 
