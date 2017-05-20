@@ -19,7 +19,7 @@ Now you should be able to use Antigen interactively:
     
 Use `antigen<Tab>` to see a listing of available commands.
 
-With Antigen loaded you can load bundles as shown in the [show-off](https://github.com/zsh-users/antigen#show-off) section.
+With Antigen loaded you can load bundles as shown in the [show-off](https://github.com/zsh-users/antigen/wiki/Show-off) section.
 
 ### Configure `.zshrc`
 
