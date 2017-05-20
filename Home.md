@@ -34,6 +34,7 @@
 
 ### External articles
 
+
 - [Oh-my-zsh is the Disease and Antigen is the Vaccine](http://joshldavis.com/2014/07/26/oh-my-zsh-is-a-disease-antigen-is-the-vaccine/)
 
 - [Awesome cmd line with antigen (zsh plugin manager)](https://medium.com/cocoaacademymag/awesome-cmd-line-with-antigen-zsh-plugin-manager-d497574f7b5)
@@ -65,4 +66,7 @@
 - [What Can Antigen Do For You?](http://blog.andrewlang.net/post/150662693408/what-can-antigen-do-for-you)
 
 - [A Modern Terminal Workflow](http://wrotenwrites.com/a_modern_terminal_workflow_3/)
+
+- [Scrap your /bin/bash shell and use /bin/zsh in Linux or MacOS](https://fazlearefin.blogspot.com.au/2017/03/scrap-your-binbash-shell-and-use-binzsh.html)
+
 
