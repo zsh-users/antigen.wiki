@@ -6,6 +6,8 @@
 
 [[Quick start]] - Quick start guide
 
+[[Show off]] - Show off
+
 [[Configuration]] - Configuration
 
 [[Commands]] - Commands
