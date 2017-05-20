@@ -4,6 +4,8 @@
 
 [[Quick start]]
 
+[[Show off]]
+
 [[Configuration]]
 
 [[Commands]]
