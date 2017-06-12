@@ -26,6 +26,8 @@ to `$ADOTDIR/bundles`.
 `ANTIGEN_LOCK` &mdash; Use this configuration to define where Antigen should
 create `.lock` files.
 
+`ANTIGEN_DEBUG_LOG` &mdash; On develop mode define the debug log path.
+
 ### Optimizations
 
 `ANTIGEN_AUTO_CONFIG` &mdash; This configuration determines if Antigen should auto
