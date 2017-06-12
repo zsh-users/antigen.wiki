@@ -1,4 +1,4 @@
-Here are some examples of usages of antigen in the wild. Please feel free to add a link to your own antigen configuration to this list.
+Here are some examples of usages of Antigen in the wild. Please feel free to add a link to your own Antigen configuration to this list.
 
 You'll find more with GitHub's [search](https://github.com/search?q=antigen&type=Code&utf8=%E2%9C%93).
 
