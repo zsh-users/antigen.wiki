@@ -8,6 +8,14 @@ Use `configure` to set up build flags, such as enable or disabling extensions:
 
     ./configure [--enable|--disable][debug|extensions|lock|parallel|cache|defer|completion]
 
+### Extensions
+
+Antigen uses an extension/hook system to provide extensibillity. Extensions can hook on different parts on the Antigen workflow at run-time being able to log/process arguments.
+
+Most functionallity is built with this system such as cache and parallelism.
+
+The system is located at src/ext/ext.zsh, the extensions are located at src/ext/*.zsh.
+
 ### Running the tests
 
 All the tests are in the `tests` folder and are run using the [cram][] test
