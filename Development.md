@@ -2,6 +2,12 @@ When making changes, edit the files in `src/`. Do not directly edit
 `bin/antigen.zsh` as that file is generated automatically. Run `make` to
 regenerate it.
 
+### Configuration
+
+Use `configure` to set up build flags, such as enable or disabling extensions:
+
+    ./configure [--enable|--disable][debug|extensions|lock|parallel|cache|defer|completion]
+
 ### Running the tests
 
 All the tests are in the `tests` folder and are run using the [cram][] test
