@@ -63,3 +63,9 @@ library of oh-my-zsh loaded. So, if you want to experiment further, issue a
 
 and continue until you're tired. At which point you can come back to this page
 ;)
+
+[syntax highlighting plugin]: https://github.com/zsh-users/zsh-syntax-highlighting
+[autoenv]: https://github.com/kennethreitz/autoenv
+[z-autoenv]: https://github.com/Tarrasch/zsh-autoenv
+[oh-my-zsh]: https://github.com/robbyrussell/oh-my-zsh
+[page on themes]: https://github.com/robbyrussell/oh-my-zsh/wiki/Themes
