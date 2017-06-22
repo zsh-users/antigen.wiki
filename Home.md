@@ -4,6 +4,8 @@
 
 [[Requirements]] - Antigen requirements
 
+[[Installation]] - Installation options
+
 [[Quick start]] - Quick start guide
 
 [[Show off]] - Show off
