@@ -50,3 +50,9 @@ but you can set this to the fork url of your own fork.
 
 `ANTIGEN_PREZTO_REPO_URL` &mdash; This is the repository url for cloning and
 updating Prezto. The default value is sorin's prezto repository (sorin-ionescu/prezto).
+
+
+### Extensions
+
+`ANTIGEN_MUTEX` &mdash; Enable or disable `lock` extension's mutex checking. This is to
+prevent multiple bundle installation happening at once.
