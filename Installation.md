@@ -1,4 +1,12 @@
-You have several alternative methods to install Antigen.
+The quick and easy way to install Antigen is to use `curl` as follows:
+
+    curl -L git.io/antigen > antigen.zsh
+
+You may as well clone our repository:
+
+    git clone https://github.com/zsh-users/antigen.git ~/antigen
+
+You have several alternative methods to install Antigen as well.
 
 - Using [Debian package](https://tracker.debian.org/pkg/zsh-antigen):
 
