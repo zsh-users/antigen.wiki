@@ -2,6 +2,8 @@
 
 [[Requirements]]
 
+[[Installation]]
+
 [[Quick start]]
 
 [[Show off]]
