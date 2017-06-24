@@ -31,3 +31,5 @@
 - [A Modern Terminal Workflow](http://wrotenwrites.com/a_modern_terminal_workflow_3/)
 
 - [Scrap your /bin/bash shell and use /bin/zsh in Linux or MacOS](https://fazlearefin.blogspot.com.au/2017/03/scrap-your-binbash-shell-and-use-binzsh.html)
+
+- [Pimp my workstation: avoir le terminal le plus classe du bureau !](https://bioinfo-fr.net/pimp-my-workstation-avoir-le-terminal-le-plus-classe-du-bureau)
