@@ -128,4 +128,4 @@ Configure your `.zshrc` file:
 In order to update antigen do the following:
 
     cd ~/.dotfiles/antigen
-    git update
+    git pull
