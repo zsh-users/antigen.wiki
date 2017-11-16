@@ -109,3 +109,23 @@ You can also use a custom library url as follow:
     antigen apply
 
 Here, `git` bundle will be loaded from `custom/library` library.
+
+
+## Adding Antigen to your dotfiles
+
+If you already have a dotfiles repo you may add Antigen to it as a submodule, as to be able to update it via `git`.
+
+Add it to your dotfiles repository, in this example located at `~/.dotfiles`:
+
+    cd ~/.dotfiles
+    git submodule add https://github.com/zsh-users/antigen.git antigen
+
+Configure your `.zshrc` file:
+
+    ANTIGEN_PATH=~/.dotfiles
+    source $ANTIGEN_PATH/antigen/antigen.zsh
+
+In order to update antigen do the following:
+
+    cd ~/.dotfiles/antigen
+    git update
