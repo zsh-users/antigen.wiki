@@ -21,3 +21,11 @@ When developing new features or fixing bugs your most common workflow would be:
     make tests
 
 You can use a filewatcher to streamline your work.
+
+You may as well run a specific test:
+
+    make tests TEST=/antigen/tests/cache.t
+
+Also with an specific ZSH version:
+
+    make tests ZSH_VERSION=zsh-5.0.0 TEST=/antigen/tests/cache.t
