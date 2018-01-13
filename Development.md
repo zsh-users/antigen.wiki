@@ -36,7 +36,9 @@ as follows:
     make tests CONTAINER_IMAGE=docker-hub/image-name ZSH_VERSION=
 
 Where `$CONTAINER_IMAGE` is a Docker Hub image name. By default `desyncr/zsh-docker-zsh-5.3`.
-If you only need to test against an specific zsh version do as follows: make tests ZSH_VERSION=zsh-5.0.0 
+If you only need to test against an specific zsh version do as follows:
+
+    make tests ZSH_VERSION=zsh-5.0.0 
 
 Docker version used is `17.03.1-ce`.
 
