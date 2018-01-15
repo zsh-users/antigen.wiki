@@ -10,7 +10,6 @@ You'll find more with GitHub's [search](https://github.com/search?q=antigen&type
 - [desyncr's antigenrc](https://github.com/desyncr/zshrc/blob/master/.antigenrc)
 - [facleg's antigenrc](https://github.com/faceleg/dotfiles/blob/master/configuration/zshrc)
 - [nathanmyles's antigenrc](https://github.com/nathanmyles/Dotfiles/blob/master/antigenrc)
-- [jsmestad's antigenrc](https://github.com/jsmestad/dotfiles/blob/master/antigenrc)
 - [kba's antigenrc](https://github.com/kba/antigen-config/blob/master/antigenrc)
 - [akoenig's antigenrc](https://github.com/akoenig/dotfiles/blob/master/.antigenrc)
 - [TheMedisGroup's antigenrc](https://github.com/TheMedisGroup/dotfiles/blob/master/antigenrc.zsh)
