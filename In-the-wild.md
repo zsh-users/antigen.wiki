@@ -15,7 +15,6 @@ You'll find more with GitHub's [search](https://github.com/search?q=antigen&type
 - [TheMedisGroup's antigenrc](https://github.com/TheMedisGroup/dotfiles/blob/master/antigenrc.zsh)
 - [tlrasor's antigenrc](https://github.com/tlrasor/zshrc/blob/osx/.antigenrc)
 - [ybham6's antigenrc](https://github.com/ybham6/.antigen/blob/master/.zshrc)
-- [applegrain's antigenrc](https://github.com/applegrain/.dotfiles/blob/master/zsh/antigenrc.zsh)
 - [marionebl's antigenrc](https://github.com/marionebl/.files/blob/master/files/antigenrc)
 - [treyx's antigenrc](https://github.com/treyx/dotfiles/blob/master/zsh/antigenrc.zsh)
 - [distkloc's antigenrc](https://github.com/distkloc/dotfiles/blob/master/zsh/.antigenrc)
