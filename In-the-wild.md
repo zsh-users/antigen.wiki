@@ -36,7 +36,6 @@ You'll find more with GitHub's [search](https://github.com/search?q=antigen&type
 - [timraymond's antigenrc](https://github.com/timraymond/dotfiles/blob/master/zshrc)
 - [marcusolsson's antigenrc](https://github.com/marcusolsson/dotfiles/blob/master/roles/zsh/files/zshrc)
 - [yiwang's antigenrc](https://github.com/yiwang/dotfiles/blob/master/home/.zshrc)
-- [keyolk's antigenrc](https://github.com/keyolk/.dotfiles/blob/master/zsh/zshrc.symlink)
 - [ajh's antigenrc](https://github.com/ajh/dotfiles/blob/master/configs/zsh/dot_zshrc)
 - [pkrefta's antigenrc](https://github.com/pkrefta/dotfiles/blob/master/zshrc)
 - [AlexisFinn's antigenrc](https://github.com/AlexisFinn/linux-home/blob/master/.zshrc)
